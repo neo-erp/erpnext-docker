@@ -31,7 +31,7 @@ jobs:
       statuses: read
       actions: read
     steps:
-      - uses: zixcel/zixcel-repository-security/.github/actions/dependabot-merge@0b0aa7bcab26d4ecb931ae51f47168eb09493421
+      - uses: zixcel/zixcel-repository-security/.github/actions/dependabot-merge@ec0e35f9e985b649eb9f7be7bee050cf515bd5f0
         with:
           required-workflows: '["OSS policy","Security regression"]'
           pull-request-number: ${{ github.event.inputs.number || '' }}
